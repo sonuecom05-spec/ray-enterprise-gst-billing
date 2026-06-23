@@ -1,0 +1,8 @@
+{
+  "name": "Remix: RAY Enterprise GST Billing Software",
+  "description": "Professional GST Billing and Multi-role ERP Software for Ray Enterprise, with bilingual support, quotation and proforma systems, and MySQL integrations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
